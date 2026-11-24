@@ -2,84 +2,72 @@
 <html lang="id">
 
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TixID - Premium Cinema & Movie Experience</title>
-    <!-- Bootstrap 5 CSS -->
+    <title>TixID Bioskop</title>
+    <link rel="icon" type="image/png" href="images/icon.png">
     <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
-    <!-- SweetAlert2 -->
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <!-- Custom CSS -->
     <link rel="stylesheet" type="text/css" href="825250051-Ivan.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <link rel="icon" href="images/icon.png" type="image/png">
 </head>
 
 <body>
-    <!-- NAVBAR (Fixed-Top, Transparan on Scroll, Dropdown Hover)-->
-    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbarAtas">
         <div class="container">
             <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
-                <span class="brand-cinema-icon me-2">
-                    <i class="bi bi-film"></i>
-                </span>
-                <span class="teks-trip">Tix</span><span class="teks-zap">ID</span>
+                <img src="images/icon.png" alt="Logo TixID" width="36" height="36" class="me-2">
+                <span class="teks-tix">Tix</span><span class="teks-id">ID</span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false"
                 aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="collapse navbar-collapse" id="menuNav">
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="javascript:void(0)" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">Home <i class="bi bi-chevron-down ms-1 small-arrow"></i></a>
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Home</a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Home One</a></li>
-                            <li><a class="dropdown-item" href="#nowShowing">Home Two (Movies)</a></li>
+                            <li><a class="dropdown-item" href="#">Home</a></li>
+                            <li><a class="dropdown-item" href="#film">List Film</a></li>
                         </ul>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="javascript:void(0)" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">Movies <i class="bi bi-chevron-down ms-1 small-arrow"></i></a>
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Movies</a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#nowShowing">Sedang Tayang (Now Showing)</a></li>
-                            <li><a class="dropdown-item" href="#destinations">Daftar Film Pilihan</a></li>
-                            <li><a class="dropdown-item" href="#trailerSection">Trailer & Sinopsis</a></li>
+                            <li><a class="dropdown-item" href="#film">Sedang Tayang</a></li>
+                            <li><a class="dropdown-item" href="#lokasi">Film Pilihan</a></li>
+                            <li><a class="dropdown-item" href="#trailer">Trailer & Sinopsis</a></li>
                         </ul>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="javascript:void(0)" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">Cinemas <i class="bi bi-chevron-down ms-1 small-arrow"></i></a>
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Cinemas</a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#aboutSection">Tentang Bioskop Kami</a></li>
-                            <li><a class="dropdown-item" href="#destinations">Lokasi Bioskop Populer</a></li>
-                            <li><a class="dropdown-item" href="#services">Studio IMAX & VIP</a></li>
+                            <li><a class="dropdown-item" href="#tentang">Tentang Kami</a></li>
+                            <li><a class="dropdown-item" href="#lokasi">Lokasi Bioskop</a></li>
+                            <li><a class="dropdown-item" href="#layanan">Studio IMAX & VIP</a></li>
                         </ul>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="javascript:void(0)" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">Promo & Features <i class="bi bi-chevron-down ms-1 small-arrow"></i></a>
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Promo & Fitur</a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#welcomeBanner">Special Offers</a></li>
-                            <li><a class="dropdown-item" href="#features">Keunggulan Layanan</a></li>
-                            <li><a class="dropdown-item" href="#testimonials">Ulasan Penonton</a></li>
+                            <li><a class="dropdown-item" href="#promo">Promo Spesial</a></li>
+                            <li><a class="dropdown-item" href="#fitur">Fasilitas Kami</a></li>
+                            <li><a class="dropdown-item" href="#ulasan">Kata Penonton</a></li>
                         </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#ctaContact">Contact</a>
+                        <a class="nav-link" href="#kontak">Contact</a>
                     </li>
                     <li class="nav-item ms-lg-2">
-                        <a href="#searchPanel" class="btn btn-nav-ticket px-3 py-1">
-                            <i class="bi bi-ticket-perforated me-1"></i> Beli Tiket
+                        <a href="#panelCari" class="btn tombol-tiket px-3 py-1">
+                            <i class="ic ic-tiket me-1"></i> Beli Tiket
                         </a>
                     </li>
                 </ul>
@@ -87,65 +75,65 @@
         </div>
     </nav>
 
-    <!-- HERO CAROUSEL (Full Height, Cursive Latin, Drag Swipe) -->
-    <div id="carouselExample" class="carousel slide position-relative" data-bs-ride="carousel" data-bs-interval="3500">
+    <!-- slider -->
+    <div id="sliderFilm" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#sliderFilm" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#sliderFilm" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#sliderFilm" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
         <div class="carousel-inner">
-            <!-- Slide 1 -->
             <div class="carousel-item active">
-                <img src="images/hero1.jpg" class="d-block w-100" alt="Auditorium Bioskop Mewah">
+                <img src="images/hero1.jpg" class="d-block w-100" alt="Auditorium Bioskop">
                 <div class="carousel-caption d-none d-md-block">
                     <h1 class="teks-latin">Cinema of Wonders</h1>
-                    <p class="teks-sub">Nikmati sensasi layar lebar mutakhir dengan audio menggelegar</p>
-                    <a href="#nowShowing" class="btn btn-outline-light px-4 py-2 mt-3 btn-discover">Discover More</a>
+                    <p class="teks-sub">Nonton layar lebar makin seru dengan suara yang menggelegar</p>
+                    <a href="#film" class="btn btn-outline-light px-4 py-2 mt-3 tombol-hero">Lihat Film</a>
                 </div>
             </div>
-            <!-- Slide 2 -->
             <div class="carousel-item">
-                <img src="images/hero2.jpg" class="d-block w-100" alt="Proyektor Bioskop Modern">
+                <img src="images/hero2.jpg" class="d-block w-100" alt="Proyektor Bioskop">
                 <div class="carousel-caption d-none d-md-block">
                     <h1 class="teks-latin">Blockbuster Experience</h1>
-                    <p class="teks-sub">Pesan tiket film favorit Anda secara instan tanpa perlu antre</p>
-                    <a href="#nowShowing" class="btn btn-outline-light px-4 py-2 mt-3 btn-discover">Discover More</a>
+                    <p class="teks-sub">Pesan tiket film favoritmu lebih cepat tanpa perlu antre</p>
+                    <a href="#film" class="btn btn-outline-light px-4 py-2 mt-3 tombol-hero">Lihat Film</a>
                 </div>
             </div>
-            <!-- Slide 3 -->
             <div class="carousel-item">
                 <img src="images/hero3.jpg" class="d-block w-100" alt="Studio VIP Bioskop">
                 <div class="carousel-caption d-none d-md-block">
                     <h1 class="teks-latin">Our Premier Studios</h1>
-                    <p class="teks-sub">Kenyamanan maksimal kelas satu dengan sofa recliner premium</p>
-                    <a href="#services" class="btn btn-outline-light px-4 py-2 mt-3 btn-discover">Discover More</a>
+                    <p class="teks-sub">Santai nonton di sofa recliner yang empuk dan nyaman</p>
+                    <a href="#layanan" class="btn btn-outline-light px-4 py-2 mt-3 tombol-hero">Lihat Studio</a>
                 </div>
             </div>
         </div>
-        <!-- Carousel Controls -->
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <button class="carousel-control-prev" type="button" data-bs-target="#sliderFilm" data-bs-slide="prev">
             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Previous</span>
         </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <button class="carousel-control-next" type="button" data-bs-target="#sliderFilm" data-bs-slide="next">
             <span class="carousel-control-next-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Next</span>
         </button>
     </div>
 
-    <!-- Container Utama Konten Halaman -->
-    <div class="container main-content-container">
+    <div class="container">
 
-        <!-- SEARCH & BOOKING FILTER PANEL (Overlapping Hero) -->
-        <div class="panel-pencarian" id="searchPanel">
+        <!-- form cari jadwal -->
+        <div class="panel-pencarian" id="panelCari">
             <div class="row align-items-end g-3">
                 <div class="col-lg-3 col-md-6">
-                    <label class="form-label fw-semibold text-secondary">
-                        <i class="bi bi-calendar3 me-1 text-info"></i> Tanggal Nonton:
+                    <label class="form-label fw-semibold text-secondary" for="tglNonton">
+                        <i class="ic ic-tgl me-1 text-info"></i> Tanggal Nonton:
                     </label>
-                    <input type="date" class="form-control custom-input" id="pickUpDate">
+                    <input type="date" class="form-control input-cari" id="tglNonton">
                 </div>
                 <div class="col-lg-3 col-md-6">
-                    <label class="form-label fw-semibold text-secondary">
-                        <i class="bi bi-clock me-1 text-info"></i> Jam Tayang:
+                    <label class="form-label fw-semibold text-secondary" for="jamTayang">
+                        <i class="ic ic-jam me-1 text-info"></i> Jam Tayang:
                     </label>
-                    <select class="form-select custom-input" id="selectTime">
+                    <select class="form-select input-cari" id="jamTayang">
                         <option selected>Pilih Jam Tayang</option>
                         <option value="1">11:30 WIB (Pagi)</option>
                         <option value="2">14:15 WIB (Siang)</option>
@@ -155,93 +143,91 @@
                     </select>
                 </div>
                 <div class="col-lg-3 col-md-6">
-                    <label class="form-label fw-semibold text-secondary">
-                        <i class="bi bi-film me-1 text-info"></i> Genre / Studio:
+                    <label class="form-label fw-semibold text-secondary" for="jenisStudio">
+                        <i class="ic ic-film me-1 text-info"></i> Genre / Studio:
                     </label>
-                    <select class="form-select custom-input" id="selectGenre">
+                    <select class="form-select input-cari" id="jenisStudio">
                         <option selected>Semua Kategori</option>
                         <option value="1">Action & Sci-Fi (IMAX)</option>
                         <option value="2">Drama & Romance (Gold Class)</option>
                         <option value="3">Horror & Thriller (4DX)</option>
                         <option value="4">Animation & Family (Regular)</option>
-                        <option value="5">Studio Private Booking</option>
+                        <option value="5">Private Studio</option>
                     </select>
                 </div>
                 <div class="col-lg-3 col-md-6">
-                    <button type="button" class="btn btn-cari" id="btnCariTiket">
-                        <i class="bi bi-search me-1"></i> Search
+                    <button type="button" class="btn tombol-cari" id="btnCari">
+                        <i class="ic ic-cari me-1"></i> Cari Jadwal
                     </button>
                 </div>
             </div>
         </div>
 
-        <!-- ABOUT US SECTION (Image with frame + 2 bullet points) -->
-        <section class="section-about-us mt-5 pt-4" id="aboutSection">
+        <!-- tentang kami -->
+        <section class="mt-5 pt-4" id="tentang">
             <div class="row align-items-center g-5">
                 <div class="col-lg-6">
-                    <div class="about-image-wrapper">
-                        <div class="about-img-box">
+                    <div class="area-foto">
+                        <div class="foto-tentang">
                             <img src="images/about_cinema.jpg" alt="Lobi Bioskop TixID" class="img-fluid rounded-3 shadow">
                         </div>
-                        <div class="about-experience-badge">
-                            <span class="badge-num">15+</span>
-                            <span class="badge-txt">Tahun Melayani Penonton</span>
+                        <div class="kotak-tahun">
+                            <span class="angka-tahun">15+</span>
+                            <span class="ket-tahun">Tahun Melayani Penonton</span>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <div class="about-content ps-lg-3">
-                        <div class="script-subtitle text-info">-- About Us --</div>
-                        <h2 class="serif-title mb-3">Best Cinema & Movie Platform</h2>
-                        <p class="text-muted leading-relaxed mb-4">
-                            TixID adalah ekosistem hiburan bioskop terdepan yang menghadirkan teknologi proyeksi laser 4K terbaru, tata suara revolusioner Dolby Atmos, dan pilihan kursi paling mewah di Indonesia. Nikmati momen menonton tak terlupakan bersama keluarga dan teman.
+                    <div class="ps-lg-3">
+                        <div class="teks-sambung text-info">-- Tentang Kami --</div>
+                        <h2 class="judul-utama mb-3">Bioskop Nyaman & Modern</h2>
+                        <p class="text-muted teks-rapi mb-4">
+                            TixID hadir dengan proyektor laser 4K, suara Dolby Atmos yang jernih, dan kursi studio yang nyaman. Cocok buat nonton bareng keluarga, pasangan, atau teman-teman di akhir pekan.
                         </p>
 
-                        <!-- Bullet 1 -->
-                        <div class="about-feature-item d-flex align-items-start mb-3">
-                            <div class="feature-icon-circle me-3">
-                                <i class="bi bi-arrow-right-short"></i>
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="ikon-bulat me-3">
+                                <i class="ic ic-panah"></i>
                             </div>
                             <div>
-                                <h5 class="fw-bold mb-1">Exciting Cinema Places</h5>
-                                <p class="text-muted small mb-0">Lokasi strategis di pusat perbelanjaan ternama dengan fasilitas ruang tunggu VIP dan kafe modern.</p>
+                                <h5 class="fw-bold mb-1">Lokasi Mudah Dijangkau</h5>
+                                <p class="text-muted small mb-0">Ada di berbagai mall besar lengkap dengan ruang tunggu nyaman dan kafe.</p>
                             </div>
                         </div>
 
-                        <!-- Bullet 2 -->
-                        <div class="about-feature-item d-flex align-items-start mb-4">
-                            <div class="feature-icon-circle me-3">
-                                <i class="bi bi-arrow-right-short"></i>
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="ikon-bulat me-3">
+                                <i class="ic ic-panah"></i>
                             </div>
                             <div>
-                                <h5 class="fw-bold mb-1">Different Studio Classes</h5>
-                                <p class="text-muted small mb-0">Pilihan variasi studio mulai dari IMAX 3D, 4DX dengan efek cuaca, hingga Gold Class sofa kulit elektrik.</p>
+                                <h5 class="fw-bold mb-1">Banyak Pilihan Studio</h5>
+                                <p class="text-muted small mb-0">Mulai dari studio reguler, IMAX 3D, 4DX, sampai Gold Class dengan sofa recliner.</p>
                             </div>
                         </div>
 
-                        <button type="button" class="btn btn-theme-cyan px-4 py-2" id="btnViewMoreAbout">
-                            View More <i class="bi bi-arrow-right ms-1"></i>
+                        <button type="button" class="btn tombol-biru px-4 py-2" id="btnTentang">
+                            Selengkapnya <i class="ic ic-panah ms-1"></i>
                         </button>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- WELCOME SPECIAL OFFERS BANNER -->
-        <section class="section-welcome-banner my-5" id="welcomeBanner">
-            <div class="welcome-banner-card position-relative overflow-hidden rounded-4">
-                <img src="images/audience_banner.jpg" alt="Penonton Bioskop Ceria" class="welcome-banner-bg w-100">
-                <div class="welcome-banner-overlay"></div>
-                <div class="welcome-banner-content">
-                    <div class="row justify-content-end">
+        <!-- banner promo -->
+        <section class="my-5" id="promo">
+            <div class="banner-promo position-relative overflow-hidden rounded-4">
+                <img src="images/audience_banner.jpg" alt="Penonton Bioskop" class="bg-promo w-100">
+                <div class="gelap-promo"></div>
+                <div class="isi-promo">
+                    <div class="row justify-content-end w-100">
                         <div class="col-lg-6 col-md-8">
-                            <div class="welcome-blue-box p-4 p-md-5 rounded-4 shadow-lg text-white">
-                                <h2 class="fw-bold mb-3">Welcome!</h2>
-                                <p class="lead-italic mb-4">
-                                    "We curate the finest cinematic journeys, luxurious theater halls, and immersive Dolby Atmos soundscapes for every true movie lover."
+                            <div class="box-biru p-4 p-md-5 rounded-4 shadow-lg text-white">
+                                <h2 class="fw-bold mb-3">Selamat Datang!</h2>
+                                <p class="teks-miring mb-4">
+                                    "Nikmati deretan film terbaru, studio yang nyaman, dan kualitas suara terbaik setiap kali nonton di TixID."
                                 </p>
-                                <button type="button" class="btn btn-light text-cyan fw-bold px-4 py-2" id="btnSpecialOffers">
-                                    View Special Offers
+                                <button type="button" class="btn btn-light teks-biru fw-bold px-4 py-2" id="btnPromo">
+                                    Cek Promo Minggu Ini
                                 </button>
                             </div>
                         </div>
@@ -250,117 +236,114 @@
             </div>
         </section>
 
-        <!-- FLEET OF LUXURY MOVIES (3 Cards with Rating, Price & Book) -->
-        <section class="section-movie-fleet my-5 pt-3" id="nowShowing">
+        <!-- list film -->
+        <section class="my-5 pt-3" id="film">
             <div class="text-center mb-5">
-                <div class="script-subtitle text-info">-- Sedang Tayang --</div>
-                <h2 class="serif-title">Fleet of Blockbuster Movies</h2>
-                <p class="text-muted">Pilih film unggulan minggu ini dan dapatkan kursi terbaik Anda sekarang</p>
+                <div class="teks-sambung text-info">-- Sedang Tayang --</div>
+                <h2 class="judul-utama">Film Pilihan Minggu Ini</h2>
+                <p class="text-muted">Pilih film yang mau ditonton dan amankan kursimu sekarang</p>
             </div>
 
             <div class="row g-4">
-                <!-- Movie Card 1 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="card card-fleet h-100 border-0 shadow-sm rounded-4 overflow-hidden">
-                        <div class="card-fleet-img-wrap position-relative">
-                            <img src="images/movie1.jpg" class="card-img-top fleet-img" alt="Film Sci-Fi Cosmic">
-                            <span class="badge-studio-type">IMAX Laser</span>
+                    <div class="card kartu-film h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="box-poster position-relative">
+                            <img src="images/movie1.jpg" class="card-img-top poster-film" alt="Interstellar Odyssey">
+                            <span class="tag-studio">IMAX Laser</span>
                         </div>
                         <div class="card-body p-4 d-flex flex-column">
                             <h4 class="card-title fw-bold mb-2">Interstellar Odyssey</h4>
-                            <div class="fleet-rating mb-3">
-                                <span class="stars text-warning me-2">
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
+                            <div class="mb-3">
+                                <span class="text-warning me-2">
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
                                 </span>
-                                <span class="rating-text text-muted small">(5.00 Rating)</span>
+                                <span class="text-muted small">(5.00 Rating)</span>
                             </div>
                             <p class="card-text text-muted small flex-grow-1">
-                                Perjalanan epik melintasi lubang cacing di luar angkasa dengan visual megah dan tata suara 12-channel yang mendebarkan.
+                                Perjalanan seru menembus luar angkasa dengan tampilan layar tajam dan suara yang bikin merinding.
                             </p>
                             <hr class="my-3 opacity-25">
                             <div class="d-flex justify-content-between align-items-center">
                                 <div>
-                                    <span class="d-block text-muted small">From</span>
-                                    <span class="price-range fw-bold text-cyan">Rp 65K - Rp 150K</span>
+                                    <span class="d-block text-muted small">Mulai dari</span>
+                                    <span class="fw-bold teks-biru">Rp 65K - Rp 150K</span>
                                 </div>
-                                <button type="button" class="btn btn-fleet-book btn-book-ticket" data-film="Interstellar Odyssey">
-                                    Book Now <i class="bi bi-arrow-right ms-1"></i>
+                                <button type="button" class="btn tombol-pesan" data-film="Interstellar Odyssey">
+                                    Pesan <i class="ic ic-panah ms-1"></i>
                                 </button>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Movie Card 2 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="card card-fleet h-100 border-0 shadow-sm rounded-4 overflow-hidden featured-card">
-                        <div class="card-fleet-img-wrap position-relative">
-                            <img src="images/movie2.jpg" class="card-img-top fleet-img" alt="Film Action Blockbuster">
-                            <span class="badge-studio-type bg-danger">4DX & 3D</span>
+                    <div class="card kartu-film h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="box-poster position-relative">
+                            <img src="images/movie2.jpg" class="card-img-top poster-film" alt="Gladiator Legacy 2026">
+                            <span class="tag-studio bg-danger">4DX & 3D</span>
                         </div>
                         <div class="card-body p-4 d-flex flex-column">
                             <h4 class="card-title fw-bold mb-2">Gladiator Legacy 2026</h4>
-                            <div class="fleet-rating mb-3">
-                                <span class="stars text-warning me-2">
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
+                            <div class="mb-3">
+                                <span class="text-warning me-2">
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
                                 </span>
-                                <span class="rating-text text-muted small">(4.98 Rating)</span>
+                                <span class="text-muted small">(4.98 Rating)</span>
                             </div>
                             <p class="card-text text-muted small flex-grow-1">
-                                Pertempuran kolosal gladiator di Colosseum dengan efek kursi gerak, semprotan angin, dan aroma realistis teknologi 4D.
+                                Aksi gladiator di arena Colosseum yang makin terasa hidup lewat kursi gerak dan efek angin studio 4DX.
                             </p>
                             <hr class="my-3 opacity-25">
                             <div class="d-flex justify-content-between align-items-center">
                                 <div>
-                                    <span class="d-block text-muted small">From</span>
-                                    <span class="price-range fw-bold text-cyan">Rp 75K - Rp 175K</span>
+                                    <span class="d-block text-muted small">Mulai dari</span>
+                                    <span class="fw-bold teks-biru">Rp 75K - Rp 175K</span>
                                 </div>
-                                <button type="button" class="btn btn-fleet-book btn-book-ticket active-book-btn" data-film="Gladiator Legacy 2026">
-                                    Book Now <i class="bi bi-arrow-right ms-1"></i>
+                                <button type="button" class="btn tombol-pesan tombol-pesan-aktif" data-film="Gladiator Legacy 2026">
+                                    Pesan <i class="ic ic-panah ms-1"></i>
                                 </button>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Movie Card 3 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="card card-fleet h-100 border-0 shadow-sm rounded-4 overflow-hidden">
-                        <div class="card-fleet-img-wrap position-relative">
-                            <img src="images/movie3.jpg" class="card-img-top fleet-img" alt="Film Fantasy Adventure">
-                            <span class="badge-studio-type bg-success">Gold Class VIP</span>
+                    <div class="card kartu-film h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="box-poster position-relative">
+                            <img src="images/movie3.jpg" class="card-img-top poster-film" alt="Mythical Realm Chronicles">
+                            <span class="tag-studio bg-success">Gold Class VIP</span>
                         </div>
                         <div class="card-body p-4 d-flex flex-column">
                             <h4 class="card-title fw-bold mb-2">Mythical Realm Chronicles</h4>
-                            <div class="fleet-rating mb-3">
-                                <span class="stars text-warning me-2">
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
-                                    <i class="bi bi-star-fill"></i>
+                            <div class="mb-3">
+                                <span class="text-warning me-2">
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
+                                    <i class="ic ic-bintang"></i>
                                 </span>
-                                <span class="rating-text text-muted small">(5.00 Rating)</span>
+                                <span class="text-muted small">(5.00 Rating)</span>
                             </div>
                             <p class="card-text text-muted small flex-grow-1">
-                                Petualangan fantasi penuh keajaiban dunia baru dengan kenyamanan sofa kulit otomatis dan sajian gourmet langsung ke kursi.
+                                Kisah petualangan fantasi penuh aksi, pas banget ditonton santai di sofa empuk sambil pesan makanan langsung ke kursi.
                             </p>
                             <hr class="my-3 opacity-25">
                             <div class="d-flex justify-content-between align-items-center">
                                 <div>
-                                    <span class="d-block text-muted small">From</span>
-                                    <span class="price-range fw-bold text-cyan">Rp 100K - Rp 250K</span>
+                                    <span class="d-block text-muted small">Mulai dari</span>
+                                    <span class="fw-bold teks-biru">Rp 100K - Rp 250K</span>
                                 </div>
-                                <button type="button" class="btn btn-fleet-book btn-book-ticket" data-film="Mythical Realm Chronicles">
-                                    Book Now <i class="bi bi-arrow-right ms-1"></i>
+                                <button type="button" class="btn tombol-pesan" data-film="Mythical Realm Chronicles">
+                                    Pesan <i class="ic ic-panah ms-1"></i>
                                 </button>
                             </div>
                         </div>
@@ -368,314 +351,296 @@
                 </div>
             </div>
 
-            <!-- View All Button -->
             <div class="text-center mt-5">
-                <button type="button" class="btn btn-outline-cyan px-5 py-2 fw-semibold" id="btnViewAllYachts">
-                    View All Movies & Studios
+                <button type="button" class="btn tombol-outline px-5 py-2 fw-semibold" id="btnSemuaFilm">
+                    Lihat Semua Film
                 </button>
             </div>
         </section>
 
-        <!-- WHAT WE OFFER (Banner with 3 Round Badges + Button) -->
-        <section class="section-what-we-offer my-5 py-4" id="services">
-            <div class="offer-banner-container position-relative rounded-4 overflow-hidden shadow">
-                <img src="images/offer_banner.jpg" alt="Cinema Experience" class="offer-bg-img w-100">
-                <div class="offer-overlay"></div>
-                <div class="offer-content p-4 p-md-5 text-center text-white">
-                    <div class="script-subtitle text-info">-- Explore --</div>
-                    <h2 class="serif-title text-white mb-4">What We Offer</h2>
+        <!-- layanan studio -->
+        <section class="my-5 py-4" id="layanan">
+            <div class="banner-layanan position-relative rounded-4 overflow-hidden shadow">
+                <img src="images/offer_banner.jpg" alt="Studio Bioskop" class="bg-layanan w-100">
+                <div class="gelap-layanan"></div>
+                <div class="isi-layanan p-4 p-md-5 text-center text-white">
+                    <div class="teks-sambung text-info">-- Pilihan Studio --</div>
+                    <h2 class="judul-utama text-white mb-4">Yang Kami Sediakan</h2>
 
-                    <!-- 3 Round Icon Badges -->
-                    <div class="row justify-content-center g-4 my-3">
+                    <div class="row justify-content-center g-4 my-3 w-100">
                         <div class="col-md-3 col-6 text-center">
-                            <div class="offer-circle-badge mx-auto mb-2">
-                                <i class="bi bi-projector"></i>
+                            <div class="bulat-layanan mx-auto mb-2">
+                                <i class="ic ic-proyektor"></i>
                             </div>
                             <h5 class="fw-bold">IMAX 3D</h5>
                             <span class="small text-white-50">Layar 28 Meter Laser</span>
                         </div>
                         <div class="col-md-3 col-6 text-center">
-                            <div class="offer-circle-badge mx-auto mb-2">
-                                <i class="bi bi-gem"></i>
+                            <div class="bulat-layanan mx-auto mb-2">
+                                <i class="ic ic-vip"></i>
                             </div>
                             <h5 class="fw-bold">Gold Class</h5>
-                            <span class="small text-white-50">Sofa Recliner & Butler</span>
+                            <span class="small text-white-50">Sofa Recliner & Lounge</span>
                         </div>
                         <div class="col-md-3 col-6 text-center">
-                            <div class="offer-circle-badge mx-auto mb-2">
-                                <i class="bi bi-hdd-network"></i>
+                            <div class="bulat-layanan mx-auto mb-2">
+                                <i class="ic ic-ruang"></i>
                             </div>
                             <h5 class="fw-bold">Private Hall</h5>
-                            <span class="small text-white-50">Sewa Eksklusif Acara</span>
+                            <span class="small text-white-50">Sewa Studio Khusus</span>
                         </div>
                     </div>
 
                     <div class="mt-4">
-                        <button type="button" class="btn btn-theme-cyan px-4 py-2" id="btnLearnMoreOffer">
-                            Learn More <i class="bi bi-arrow-right ms-1"></i>
+                        <button type="button" class="btn tombol-biru px-4 py-2" id="btnLayanan">
+                            Info Detail <i class="ic ic-panah ms-1"></i>
                         </button>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- PLACES TO GO / POPULAR CINEMA DESTINATIONS (Asymmetric Grid) -->
-        <section class="section-destinations my-5 pt-3" id="destinations">
+        <!-- lokasi bioskop -->
+        <section class="my-5 pt-3" id="lokasi">
             <div class="text-center mb-5">
-                <div class="script-subtitle text-info">-- Places To Go --</div>
-                <h2 class="serif-title">Popular Cinema Destinations</h2>
-                <p class="text-muted">Jelajahi studio bioskop TixID termegah di berbagai kota besar</p>
+                <div class="teks-sambung text-info">-- Cabang Kami --</div>
+                <h2 class="judul-utama">Lokasi Bioskop Populer</h2>
+                <p class="text-muted">Cari cabang TixID terdekat di sekitar kamu</p>
             </div>
 
-            <!-- Asymmetric Grid Structure -->
             <div class="row g-3">
-                <!-- Col 1: Large Box (Switzerland equivalent) -->
                 <div class="col-lg-5 col-md-6">
-                    <div class="destination-card h-100 rounded-3 overflow-hidden position-relative">
-                        <img src="images/cinema_loc1.jpg" alt="Grand Indonesia IMAX" class="w-100 h-100 dest-img">
-                        <div class="dest-gradient-overlay"></div>
-                        <h4 class="dest-title">Grand Indonesia IMAX</h4>
+                    <div class="box-lokasi h-100 rounded-3 overflow-hidden position-relative">
+                        <img src="images/cinema_loc1.jpg" alt="Grand Indonesia IMAX" class="w-100 h-100 foto-lokasi">
+                        <div class="gelap-lokasi"></div>
+                        <h4 class="nama-lokasi">Grand Indonesia IMAX</h4>
                     </div>
                 </div>
 
-                <!-- Col 2: Tall Box (United Kingdom equivalent) -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="destination-card h-100 rounded-3 overflow-hidden position-relative">
-                        <img src="images/cinema_loc2.jpg" alt="Plaza Senayan Gold" class="w-100 h-100 dest-img">
-                        <div class="dest-gradient-overlay"></div>
-                        <h4 class="dest-title">Plaza Senayan Gold</h4>
+                    <div class="box-lokasi h-100 rounded-3 overflow-hidden position-relative">
+                        <img src="images/cinema_loc2.jpg" alt="Plaza Senayan Gold" class="w-100 h-100 foto-lokasi">
+                        <div class="gelap-lokasi"></div>
+                        <h4 class="nama-lokasi">Plaza Senayan Gold</h4>
                     </div>
                 </div>
 
-                <!-- Col 3: Stack of 2 (Bangladesh & Middle East equivalent) -->
                 <div class="col-lg-3 col-md-12">
                     <div class="row g-3 h-100">
                         <div class="col-12 h-50">
-                            <div class="destination-card h-100 rounded-3 overflow-hidden position-relative">
-                                <img src="images/cinema_loc3.jpg" alt="Central Park 4DX" class="w-100 h-100 dest-img">
-                                <div class="dest-gradient-overlay"></div>
-                                <h4 class="dest-title">Central Park 4DX</h4>
+                            <div class="box-lokasi h-100 rounded-3 overflow-hidden position-relative">
+                                <img src="images/cinema_loc3.jpg" alt="Central Park 4DX" class="w-100 h-100 foto-lokasi">
+                                <div class="gelap-lokasi"></div>
+                                <h4 class="nama-lokasi">Central Park 4DX</h4>
                             </div>
                         </div>
                         <div class="col-12 h-50">
-                            <div class="destination-card h-100 rounded-3 overflow-hidden position-relative">
-                                <img src="images/cinema_loc4.jpg" alt="Senayan City ScreenX" class="w-100 h-100 dest-img">
-                                <div class="dest-gradient-overlay"></div>
-                                <h4 class="dest-title">Senayan City ScreenX</h4>
+                            <div class="box-lokasi h-100 rounded-3 overflow-hidden position-relative">
+                                <img src="images/cinema_loc4.jpg" alt="Senayan City ScreenX" class="w-100 h-100 foto-lokasi">
+                                <div class="gelap-lokasi"></div>
+                                <h4 class="nama-lokasi">Senayan City ScreenX</h4>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Bottom Row: 3 Boxes (Thailand, Singapore, Dubai Desert equivalent) -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="destination-card rounded-3 overflow-hidden position-relative dest-bottom-card">
-                        <img src="images/cinema_loc5.jpg" alt="Kelapa Gading XXI" class="w-100 h-100 dest-img">
-                        <div class="dest-gradient-overlay"></div>
-                        <h4 class="dest-title">Kelapa Gading Multiplex</h4>
+                    <div class="box-lokasi box-lokasi-kecil rounded-3 overflow-hidden position-relative">
+                        <img src="images/cinema_loc5.jpg" alt="Kelapa Gading Multiplex" class="w-100 h-100 foto-lokasi">
+                        <div class="gelap-lokasi"></div>
+                        <h4 class="nama-lokasi">Kelapa Gading Multiplex</h4>
                     </div>
                 </div>
 
                 <div class="col-lg-4 col-md-6">
-                    <div class="destination-card rounded-3 overflow-hidden position-relative dest-bottom-card">
-                        <img src="images/cinema_loc6.jpg" alt="PIK Avenue Premiere" class="w-100 h-100 dest-img">
-                        <div class="dest-gradient-overlay"></div>
-                        <h4 class="dest-title">PIK Avenue Premiere</h4>
+                    <div class="box-lokasi box-lokasi-kecil rounded-3 overflow-hidden position-relative">
+                        <img src="images/cinema_loc6.jpg" alt="PIK Avenue Premiere" class="w-100 h-100 foto-lokasi">
+                        <div class="gelap-lokasi"></div>
+                        <h4 class="nama-lokasi">PIK Avenue Premiere</h4>
                     </div>
                 </div>
 
                 <div class="col-lg-4 col-md-12">
-                    <div class="destination-card rounded-3 overflow-hidden position-relative dest-bottom-card">
-                        <img src="images/hero2.jpg" alt="Gandaria City Lounge" class="w-100 h-100 dest-img">
-                        <div class="dest-gradient-overlay"></div>
-                        <h4 class="dest-title">Gandaria City Gold</h4>
+                    <div class="box-lokasi box-lokasi-kecil rounded-3 overflow-hidden position-relative">
+                        <img src="images/hero2.jpg" alt="Gandaria City Gold" class="w-100 h-100 foto-lokasi">
+                        <div class="gelap-lokasi"></div>
+                        <h4 class="nama-lokasi">Gandaria City Gold</h4>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- VIDEO TRAILER BANNER & STATS COUNTER BAR -->
-        <section class="section-video-counter my-5" id="trailerSection">
-            <div class="video-banner-box position-relative rounded-top-4 overflow-hidden shadow">
-                <img src="images/trailer_banner.jpg" alt="Official Movie Trailer" class="w-100 video-bg-img">
-                <div class="video-overlay d-flex align-items-center justify-content-center">
-                    <!-- Pulsating Play Button -->
-                    <button type="button" class="btn-play-pulse" id="btnPlayTrailer" title="Putar Trailer Resmi">
-                        <span class="play-pulse-ring"></span>
-                        <span class="play-pulse-core">
-                            <i class="bi bi-play-fill"></i>
+        <!-- trailer dan angka -->
+        <section class="my-5" id="trailer">
+            <div class="banner-video position-relative rounded-top-4 overflow-hidden shadow">
+                <img src="images/trailer_banner.jpg" alt="Trailer Resmi" class="w-100 bg-video">
+                <div class="tengah-video d-flex align-items-center justify-content-center">
+                    <button type="button" class="tombol-play" id="btnPlay" title="Putar Trailer">
+                        <span class="ring-play"></span>
+                        <span class="isi-play">
+                            <i class="ic ic-play"></i>
                         </span>
                     </button>
                 </div>
-                <div class="video-caption-text text-center text-white pb-3">
-                    <h3 class="fw-bold mb-1">Watch Official Blockbuster Trailer</h3>
-                    <p class="small text-white-50">Klik tombol play untuk menyaksikan teaser film eksklusif TixID</p>
+                <div class="ket-video text-center text-white pb-3">
+                    <h3 class="fw-bold mb-1">Tonton Trailer Film Terbaru</h3>
+                    <p class="small text-white-50">Klik tombol play buat lihat cuplikan filmnya</p>
                 </div>
             </div>
 
-            <!-- Attached Blue Counter Bar -->
-            <div class="counter-bar bg-dark-blue text-white rounded-bottom-4 p-4 shadow">
+            <div class="baris-angka bg-gelap text-white rounded-bottom-4 p-4 shadow">
                 <div class="row text-center g-3">
                     <div class="col-md-3 col-6">
-                        <div class="counter-num fw-bold text-cyan">3.8M+</div>
-                        <div class="counter-label text-white-50 small">Tiket Terjual</div>
+                        <div class="angka-info fw-bold teks-biru">3.8M+</div>
+                        <div class="text-white-50 small">Tiket Terjual</div>
                     </div>
                     <div class="col-md-3 col-6">
-                        <div class="counter-num fw-bold text-cyan">250+</div>
-                        <div class="counter-label text-white-50 small">Layar Bioskop</div>
+                        <div class="angka-info fw-bold teks-biru">250+</div>
+                        <div class="text-white-50 small">Layar Bioskop</div>
                     </div>
                     <div class="col-md-3 col-6">
-                        <div class="counter-num fw-bold text-cyan">180+</div>
-                        <div class="counter-label text-white-50 small">Film Box Office</div>
+                        <div class="angka-info fw-bold teks-biru">180+</div>
+                        <div class="text-white-50 small">Film Box Office</div>
                     </div>
                     <div class="col-md-3 col-6">
-                        <div class="counter-num fw-bold text-cyan">99.4%</div>
-                        <div class="counter-label text-white-50 small">Kepuasan Penonton</div>
+                        <div class="angka-info fw-bold teks-biru">99.4%</div>
+                        <div class="text-white-50 small">Penonton Puas</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- BASIC FEATURES / OUR WAY TO SUCCESS (6 Feature Cards) -->
-        <section class="section-features my-5 pt-3" id="features">
+        <!-- fitur -->
+        <section class="my-5 pt-3" id="fitur">
             <div class="text-center mb-5">
-                <div class="script-subtitle text-info">-- Basic Features --</div>
-                <h2 class="serif-title">Our Way to Success</h2>
-                <p class="text-muted">Standar keunggulan fasilitas bioskop modern untuk kenyamanan Anda</p>
+                <div class="teks-sambung text-info">-- Fasilitas --</div>
+                <h2 class="judul-utama">Kenapa Nonton di Sini?</h2>
+                <p class="text-muted">Biar pengalaman nontonmu makin gampang dan nyaman</p>
             </div>
 
             <div class="row g-4">
-                <!-- Feature 1 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="feature-box p-4 rounded-4 bg-white shadow-sm h-100">
-                        <div class="feature-box-icon text-cyan mb-3">
-                            <i class="bi bi-ticket-detailed fs-1"></i>
+                    <div class="box-fitur p-4 rounded-4 bg-white shadow-sm h-100">
+                        <div class="ikon-fitur teks-biru mb-3">
+                            <i class="ic ic-tiket fs-1"></i>
                         </div>
-                        <h4 class="fw-bold mb-2">Instant Booking</h4>
+                        <h4 class="fw-bold mb-2">Pesan Cepat</h4>
                         <p class="text-muted small mb-0">
-                            Pesan tiket dan tentukan kursi idaman dalam hitungan detik. Cukup pindai e-tiket barcode saat tiba di gerbang studio.
+                            Pilih film dan kursi cuma dalam beberapa klik. Sampai di bioskop tinggal scan e-tiket aja.
                         </p>
                     </div>
                 </div>
 
-                <!-- Feature 2 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="feature-box p-4 rounded-4 bg-white shadow-sm h-100">
-                        <div class="feature-box-icon text-cyan mb-3">
-                            <i class="bi bi-speaker fs-1"></i>
+                    <div class="box-fitur p-4 rounded-4 bg-white shadow-sm h-100">
+                        <div class="ikon-fitur teks-biru mb-3">
+                            <i class="ic ic-audio fs-1"></i>
                         </div>
-                        <h4 class="fw-bold mb-2">Dolby Atmos Audio</h4>
+                        <h4 class="fw-bold mb-2">Suara Dolby Atmos</h4>
                         <p class="text-muted small mb-0">
-                            Tata suara tiga dimensi 360 derajat yang jernih dan mendalam, membuat Anda serasa berada di tengah-tengah peristiwa film.
+                            Audio jernih dari segala arah yang bikin tiap adegan film terasa lebih nyata.
                         </p>
                     </div>
                 </div>
 
-                <!-- Feature 3 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="feature-box p-4 rounded-4 bg-white shadow-sm h-100">
-                        <div class="feature-box-icon text-cyan mb-3">
-                            <i class="bi bi-display fs-1"></i>
+                    <div class="box-fitur p-4 rounded-4 bg-white shadow-sm h-100">
+                        <div class="ikon-fitur teks-biru mb-3">
+                            <i class="ic ic-layar fs-1"></i>
                         </div>
-                        <h4 class="fw-bold mb-2">IMAX 4K Laser</h4>
+                        <h4 class="fw-bold mb-2">Layar IMAX 4K</h4>
                         <p class="text-muted small mb-0">
-                            Proyektor laser canggih dengan kecerahan maksimal dan rasio kontras superior pada bentang layar raksasa spektakuler.
+                            Gambar lebih terang, tajam, dan warna lebih keluar berkat proyektor laser terbaru.
                         </p>
                     </div>
                 </div>
 
-                <!-- Feature 4 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="feature-box p-4 rounded-4 bg-white shadow-sm h-100">
-                        <div class="feature-box-icon text-cyan mb-3">
-                            <i class="bi bi-cup-straw fs-1"></i>
+                    <div class="box-fitur p-4 rounded-4 bg-white shadow-sm h-100">
+                        <div class="ikon-fitur teks-biru mb-3">
+                            <i class="ic ic-minum fs-1"></i>
                         </div>
-                        <h4 class="fw-bold mb-2">Seat Food Delivery</h4>
+                        <h4 class="fw-bold mb-2">Antar ke Kursi</h4>
                         <p class="text-muted small mb-0">
-                            Nikmati popcorn segar, minuman dingin, dan menu lezat yang diantar langsung ke kursi Anda tanpa mengganggu waktu nonton.
+                            Pesan popcorn atau minuman langsung diantar ke kursi, jadi gak perlu ketinggalan film.
                         </p>
                     </div>
                 </div>
 
-                <!-- Feature 5 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="feature-box p-4 rounded-4 bg-white shadow-sm h-100">
-                        <div class="feature-box-icon text-cyan mb-3">
-                            <i class="bi bi-award fs-1"></i>
+                    <div class="box-fitur p-4 rounded-4 bg-white shadow-sm h-100">
+                        <div class="ikon-fitur teks-biru mb-3">
+                            <i class="ic ic-poin fs-1"></i>
                         </div>
-                        <h4 class="fw-bold mb-2">Loyalty Points & Deals</h4>
+                        <h4 class="fw-bold mb-2">Poin & Diskon</h4>
                         <p class="text-muted small mb-0">
-                            Kumpulkan poin TixClub setiap transaksi dan tukarkan dengan tiket gratis, merchandise bioskop, serta diskon spesial hari kerja.
+                            Kumpulkan poin tiap beli tiket dan tukar dengan voucher diskon atau tiket gratis.
                         </p>
                     </div>
                 </div>
 
-                <!-- Feature 6 -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="feature-box p-4 rounded-4 bg-white shadow-sm h-100">
-                        <div class="feature-box-icon text-cyan mb-3">
-                            <i class="bi bi-headset fs-1"></i>
+                    <div class="box-fitur p-4 rounded-4 bg-white shadow-sm h-100">
+                        <div class="ikon-fitur teks-biru mb-3">
+                            <i class="ic ic-cs fs-1"></i>
                         </div>
-                        <h4 class="fw-bold mb-2">24/7 Customer Care</h4>
+                        <h4 class="fw-bold mb-2">Bantuan 24 Jam</h4>
                         <p class="text-muted small mb-0">
-                            Tim pusat bantuan siap melayani pertanyaan seputar jadwal tayang, pemindahan jadwal, serta konfirmasi tiket Anda kapan saja.
+                            Ada kendala soal tiket atau jadwal? Tim CS kami siap bantu kapan saja.
                         </p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 11. TESTIMONIALS SECTION (Quotes + 3 Reviewer Avatars) -->
-        <section class="section-testimonials my-5" id="testimonials">
-            <div class="testimonial-card-bg position-relative rounded-4 overflow-hidden p-4 p-md-5 text-white">
-                <img src="images/hero1.jpg" alt="Suasana Bioskop" class="testi-bg-blur">
-                <div class="testi-dark-overlay"></div>
+        <!-- ulasan -->
+        <section class="my-5" id="ulasan">
+            <div class="box-ulasan position-relative rounded-4 overflow-hidden p-4 p-md-5 text-white">
+                <img src="images/hero1.jpg" alt="Suasana Bioskop" class="bg-ulasan">
+                <div class="gelap-ulasan"></div>
                 <div class="position-relative z-1">
                     <div class="text-center mb-5">
-                        <div class="script-subtitle text-info">-- Our Reviews --</div>
-                        <h2 class="serif-title text-white">What Movie Lovers Say</h2>
-                        <p class="lead-italic text-white-50">"Your appreciation means the world to us, and we're delighted that you enjoyed your cinema experience."</p>
+                        <div class="teks-sambung text-info">-- Ulasan --</div>
+                        <h2 class="judul-utama text-white">Kata Penonton Kami</h2>
+                        <p class="teks-miring text-white-50">"Terima kasih sudah nonton bareng TixID, berikut cerita dari mereka."</p>
                     </div>
 
                     <div class="row g-4 text-center">
-                        <!-- Reviewer 1 -->
                         <div class="col-lg-4 col-md-6">
-                            <div class="reviewer-item p-3">
-                                <div class="avatar-wrap mb-3 mx-auto">
-                                    <img src="images/avatar1.jpg" alt="Reza Rahadian" class="rounded-circle reviewer-avatar">
+                            <div class="p-3">
+                                <div class="mb-3 mx-auto">
+                                    <img src="images/avatar1.jpg" alt="Reza Pratama" class="rounded-circle foto-profil">
                                 </div>
-                                <h5 class="fw-bold mb-1">Mydul Islam</h5>
-                                <span class="text-info small d-block mb-2">Film Critic & Enthusiast</span>
-                                <p class="text-white-50 small italic">
-                                    "Kualitas layar IMAX dan kejernihan sound Dolby Atmos di TixID membuat setiap momen film terasa nyata dan mendalam!"
+                                <h5 class="fw-bold mb-1">Reza Pratama</h5>
+                                <span class="text-info small d-block mb-2">Pengulas Film</span>
+                                <p class="text-white-50 small">
+                                    "Layar IMAX dan suara Dolby Atmos di sini beneran mantap, nonton film action jadi jauh lebih seru!"
                                 </p>
                             </div>
                         </div>
 
-                        <!-- Reviewer 2 -->
                         <div class="col-lg-4 col-md-6">
-                            <div class="reviewer-item p-3">
-                                <div class="avatar-wrap mb-3 mx-auto">
-                                    <img src="images/avatar2.jpg" alt="Dian Sastrowardoyo" class="rounded-circle reviewer-avatar">
+                            <div class="p-3">
+                                <div class="mb-3 mx-auto">
+                                    <img src="images/avatar2.jpg" alt="Dian Permata" class="rounded-circle foto-profil">
                                 </div>
-                                <h5 class="fw-bold mb-1">Rakib Roni</h5>
-                                <span class="text-info small d-block mb-2">Cinema Producer</span>
-                                <p class="text-white-50 small italic">
-                                    "Layanan Gold Class sangat luar biasa nyaman. Kursi recliner empuk dan menu F&B diantar tepat waktu tanpa kendala."
+                                <h5 class="fw-bold mb-1">Dian Permata</h5>
+                                <span class="text-info small d-block mb-2">Produser Film</span>
+                                <p class="text-white-50 small">
+                                    "Gold Class-nya nyaman banget. Sofanya empuk dan makanan yang dipesan datang tepat waktu."
                                 </p>
                             </div>
                         </div>
 
-                        <!-- Reviewer 3 -->
                         <div class="col-lg-4 col-md-12">
-                            <div class="reviewer-item p-3">
-                                <div class="avatar-wrap mb-3 mx-auto">
-                                    <img src="images/avatar3.jpg" alt="Raditya Dika" class="rounded-circle reviewer-avatar">
+                            <div class="p-3">
+                                <div class="mb-3 mx-auto">
+                                    <img src="images/avatar3.jpg" alt="Aditya Nugraha" class="rounded-circle foto-profil">
                                 </div>
-                                <h5 class="fw-bold mb-1">Lisa J. Franco</h5>
-                                <span class="text-info small d-block mb-2">Community Moviegoer</span>
-                                <p class="text-white-50 small italic">
-                                    "Pesan tiket bioskop jadi gampang banget tanpa antre. Banyak promo menarik dan lokasi bioskopnya sangat lengkap!"
+                                <h5 class="fw-bold mb-1">Aditya Nugraha</h5>
+                                <span class="text-info small d-block mb-2">Pencinta Film</span>
+                                <p class="text-white-50 small">
+                                    "Beli tiket gampang banget gak pakai antre. Promonya juga sering ada dan cabangnya banyak."
                                 </p>
                             </div>
                         </div>
@@ -684,147 +649,156 @@
             </div>
         </section>
 
-        <!-- CALL TO ACTION (CTA) SECTION -->
-        <section class="cta-section text-center my-5 py-5" id="ctaContact">
-            <h2 class="cta-title">Interested in Chartering<br>Your Private Cinema?</h2>
-            <p class="cta-text">
-                Ingin mengadakan acara nonton bersama eksklusif, peluncuran produk perusahaan, atau pesta ulang tahun pribadi di studio bioskop berkelas bintang lima?<br>
-                Hubungi tim manajer bioskop kami untuk reservasi dan penawaran paket privat terbaik.
+        <!-- kontak sewa studio -->
+        <section class="bagian-cta text-center my-5 py-5" id="kontak">
+            <h2 class="judul-cta">Mau Sewa Satu Studio<br>Buat Acara Khusus?</h2>
+            <p class="teks-cta">
+                Mau bikin acara nobar, gathering kantor, atau ulang tahun bareng teman di studio bioskop sendiri?<br>
+                Hubungi tim kami untuk cek jadwal kosong dan harga paketnya.
             </p>
-            <button type="button" class="btn btn-cta" id="btnContactManager">
-                Contact Manager
+            <button type="button" class="btn tombol-cta" id="btnKontak">
+                Hubungi Manajer
             </button>
         </section>
 
-    </div> <!-- Akhir Container Utama -->
+    </div>
 
-    <!-- 13. FLOATING BUTTONS (Scroll-to-top & Chat Modal Button) -->
-    <div class="floating-left">
+    <!-- tombol melayang -->
+    <div class="posisi-kiri">
         <button id="tombolAtas" class="tombol-scroll" title="Ke Atas">&#9650;</button>
     </div>
 
-    <div class="floating-right">
-        <button class="tombol-chat" title="Chat Customer Service" data-bs-toggle="modal" data-bs-target="#chatModal">
-            <i class="bi bi-chat-dots-fill"></i>
+    <div class="posisi-kanan">
+        <button id="tombolChat" class="tombol-chat" title="Chat" data-bs-toggle="modal" data-bs-target="#chatModal">
+            <i class="ic ic-chat"></i>
         </button>
     </div>
 
-    <!-- 14. CHAT MODAL (Bootstrap 5 Dialog Form) -->
-    <div class="modal fade" id="chatModal" tabindex="-1" aria-labelledby="chatModalLabel" aria-hidden="true">
+    <!-- modal chat -->
+    <div class="modal fade" id="chatModal" tabindex="-1" aria-labelledby="labelChat" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content border-0 shadow-lg rounded-4">
-                <div class="modal-header bg-dark-blue text-white rounded-top-4">
-                    <h5 class="modal-title d-flex align-items-center" id="chatModalLabel">
-                        <i class="bi bi-headset me-2 text-cyan"></i> Silakan Berikan Pesan Disini!
+                <div class="modal-header bg-gelap text-white rounded-top-4">
+                    <h5 class="modal-title d-flex align-items-center" id="labelChat">
+                        <i class="ic ic-cs me-2 teks-biru"></i> Silahkan berikan pesan disini!
                     </h5>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body p-4">
                     <form id="formChat">
                         <div class="mb-3">
-                            <label for="namaPengirim" class="form-label fw-semibold">Nama Lengkap</label>
-                            <input type="text" class="form-control custom-input" id="namaPengirim"
+                            <label for="namaPengirim" class="form-label fw-semibold">Nama</label>
+                            <input type="text" class="form-control input-cari" id="namaPengirim"
                                 placeholder="Masukkan nama Anda">
                         </div>
                         <div class="mb-3">
-                            <label for="emailPengirim" class="form-label fw-semibold">Alamat Email</label>
-                            <input type="email" class="form-control custom-input" id="emailPengirim"
-                                placeholder="nama@contoh.com">
+                            <label for="emailPengirim" class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control input-cari" id="emailPengirim"
+                                placeholder="nama@example.com">
                         </div>
                         <div class="mb-3">
-                            <label for="kategoriPesan" class="form-label fw-semibold">Kategori Pertanyaan</label>
-                            <select class="form-select custom-input" id="kategoriPesan">
+                            <label for="kategoriPesan" class="form-label fw-semibold">Topik</label>
+                            <select class="form-select input-cari" id="kategoriPesan">
                                 <option selected>Pemesanan Tiket & Jadwal</option>
-                                <option value="1">Sewa Studio Bioskop Pribadi</option>
-                                <option value="2">Promo & TixClub Rewards</option>
-                                <option value="3">Keluhan & Saran Layanan</option>
-                                <option value="4">Kerjasama Bisnis & Iklan</option>
+                                <option value="1">Sewa Studio Pribadi</option>
+                                <option value="2">Promo & Poin Member</option>
+                                <option value="3">Keluhan & Saran</option>
+                                <option value="4">Kerjasama & Iklan</option>
                             </select>
                         </div>
                         <div class="mb-3">
                             <label for="isiPesan" class="form-label fw-semibold">Isi Pesan</label>
-                            <textarea class="form-control custom-input" id="isiPesan" rows="4"
-                                placeholder="Tuliskan pertanyaan atau kebutuhan Anda di sini..."></textarea>
+                            <textarea class="form-control input-cari" id="isiPesan" rows="4"
+                                placeholder="Tuliskan pesan Anda di sini..."></textarea>
                         </div>
                     </form>
                 </div>
                 <div class="modal-footer bg-light rounded-bottom-4">
                     <button type="button" class="btn btn-secondary px-3" data-bs-dismiss="modal">Batal</button>
-                    <button type="button" class="btn btn-theme-cyan px-4" id="btnKirimPesan">
-                        <i class="bi bi-send me-1"></i> Kirim Pesan
-                    </button>
+                    <button type="button" class="btn tombol-biru px-4" id="btnKirim">kirim pesan</button>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- VIDEO MODAL (Untuk Memutar Trailer Resmi) -->
+    <!-- modal info -->
+    <div class="modal fade" id="infoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4">
+                <div class="modal-header bg-gelap text-white rounded-top-4">
+                    <h5 class="modal-title" id="judulInfo">Info</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4" id="isiInfo"></div>
+                <div class="modal-footer bg-light rounded-bottom-4">
+                    <button type="button" class="btn tombol-biru px-4" data-bs-dismiss="modal" id="btnOkInfo">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- modal trailer -->
     <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered modal-lg">
             <div class="modal-content bg-dark text-white border-0 rounded-4 overflow-hidden">
                 <div class="modal-header border-0 pb-0">
-                    <h5 class="modal-title text-cyan"><i class="bi bi-play-circle me-2"></i>Official Movie Teaser</h5>
+                    <h5 class="modal-title teks-biru"><i class="ic ic-play me-2"></i>Trailer Film</h5>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body p-4 text-center">
                     <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow">
-                        <iframe id="trailerFrame" src="https://www.youtube.com/embed/Way9Dexny3w?enablejsapi=1" title="Movie Trailer" allowfullscreen></iframe>
+                        <iframe id="frameTrailer" src="https://www.youtube.com/embed/Way9Dexny3w?enablejsapi=1" title="Trailer Film" allowfullscreen></iframe>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- 16. FOOTER (Dark Navy, 4 Columns, Quicklinks, Gallery) -->
-    <footer class="footer-dark mt-5">
+    <!-- footer -->
+    <footer class="footer-gelap mt-5">
         <div class="container pt-5">
             <div class="row g-4">
-                <!-- Column 1: Brand & Bio -->
                 <div class="col-lg-3 col-md-6">
                     <a class="navbar-brand fw-bold d-inline-flex align-items-center mb-3" href="#">
-                        <span class="brand-cinema-icon me-2">
-                            <i class="bi bi-film"></i>
-                        </span>
-                        <span class="fs-3 text-white">Tix</span><span class="fs-3 text-cyan">ID</span>
+                        <img src="images/icon.png" alt="Logo TixID" width="36" height="36" class="me-2">
+                        <span class="fs-3 text-white">Tix</span><span class="fs-3 teks-biru">ID</span>
                     </a>
-                    <p class="text-white-50 small leading-relaxed mb-4">
-                        TixID adalah jaringan bioskop dan platform reservasi tiket bioskop terdepan di Indonesia. Kami menghadirkan tayangan visual layar lebar terbaik dengan kenyamanan tanpa batas.
+                    <p class="text-white-50 small teks-rapi mb-4">
+                        TixID adalah bioskop dan layanan pesan tiket film di Indonesia. Nonton jadi lebih mudah, cepat, dan nyaman.
                     </p>
-                    <div class="d-flex social-links">
-                        <a href="javascript:void(0)" class="social-icon" title="Facebook"><i class="bi bi-facebook"></i></a>
-                        <a href="javascript:void(0)" class="social-icon" title="Pinterest"><i class="bi bi-pinterest"></i></a>
-                        <a href="javascript:void(0)" class="social-icon" title="Instagram"><i class="bi bi-instagram"></i></a>
-                        <a href="javascript:void(0)" class="social-icon" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <div class="d-flex sosmed">
+                        <a href="javascript:void(0)" class="link-sosmed" title="Facebook"><i class="ic ic-fb"></i></a>
+                        <a href="javascript:void(0)" class="link-sosmed" title="Pinterest"><i class="ic ic-pin"></i></a>
+                        <a href="javascript:void(0)" class="link-sosmed" title="Instagram"><i class="ic ic-ig"></i></a>
+                        <a href="javascript:void(0)" class="link-sosmed" title="LinkedIn"><i class="ic ic-in"></i></a>
                     </div>
                 </div>
 
-                <!-- Column 2: Quicklinks -->
                 <div class="col-lg-3 col-md-6 ps-lg-4">
-                    <h5 class="text-white mb-4 serif-heading">Quicklinks</h5>
-                    <ul class="list-unstyled footer-links">
-                        <li><a href="#"><i class="bi bi-chevron-right me-1 small"></i> Home</a></li>
-                        <li><a href="#nowShowing"><i class="bi bi-chevron-right me-1 small"></i> Yesht Rent (Movies)</a></li>
-                        <li><a href="#destinations"><i class="bi bi-chevron-right me-1 small"></i> Destinations (Cinemas)</a></li>
-                        <li><a href="#services"><i class="bi bi-chevron-right me-1 small"></i> Pages & Features</a></li>
-                        <li><a href="#welcomeBanner"><i class="bi bi-chevron-right me-1 small"></i> Blog & Special Offers</a></li>
-                        <li><a href="#ctaContact"><i class="bi bi-chevron-right me-1 small"></i> Contact</a></li>
+                    <h5 class="text-white mb-4 judul-footer">Quicklinks</h5>
+                    <ul class="list-unstyled link-footer">
+                        <li><a href="#"><i class="ic ic-kanan me-1 small"></i> Home</a></li>
+                        <li><a href="#film"><i class="ic ic-kanan me-1 small"></i> Sedang Tayang</a></li>
+                        <li><a href="#lokasi"><i class="ic ic-kanan me-1 small"></i> Lokasi Bioskop</a></li>
+                        <li><a href="#layanan"><i class="ic ic-kanan me-1 small"></i> Studio & Layanan</a></li>
+                        <li><a href="#promo"><i class="ic ic-kanan me-1 small"></i> Promo Spesial</a></li>
+                        <li><a href="#kontak"><i class="ic ic-kanan me-1 small"></i> Contact</a></li>
                     </ul>
                 </div>
 
-                <!-- Column 3: Get In Touch -->
                 <div class="col-lg-3 col-md-6">
-                    <h5 class="text-white mb-4 serif-heading">Get In Touch</h5>
+                    <h5 class="text-white mb-4 judul-footer">Get In Touch</h5>
 
                     <div class="d-flex mb-3 align-items-start">
-                        <i class="bi bi-geo-alt fs-5 me-3 icon-biru"></i>
+                        <i class="ic ic-lokasi fs-5 me-3 ikon-biru"></i>
                         <div>
                             <strong class="text-white d-block mb-1">Location:</strong>
-                            <span class="text-white-50 small">Grand Indonesia West Mall Lt. 8, Central Jakarta, Indonesia</span>
+                            <span class="text-white-50 small">Grand Indonesia West Mall Lt. 8, Jakarta Pusat</span>
                         </div>
                     </div>
 
                     <div class="d-flex mb-3 align-items-start">
-                        <i class="bi bi-envelope fs-5 me-3 icon-biru"></i>
+                        <i class="ic ic-email fs-5 me-3 ikon-biru"></i>
                         <div>
                             <strong class="text-white d-block mb-1">Email:</strong>
                             <span class="text-white-50 small">ivan.825250051@stu.untar.ac.id</span>
@@ -832,7 +806,7 @@
                     </div>
 
                     <div class="d-flex mb-3 align-items-start">
-                        <i class="bi bi-telephone fs-5 me-3 icon-biru"></i>
+                        <i class="ic ic-telp fs-5 me-3 ikon-biru"></i>
                         <div>
                             <strong class="text-white d-block mb-1">Phone:</strong>
                             <span class="text-white-50 small">+62 21 5050 1234</span>
@@ -840,28 +814,27 @@
                     </div>
                 </div>
 
-                <!-- Column 4: Gallery (2x2 Grid) -->
                 <div class="col-lg-3 col-md-6">
-                    <h5 class="text-white mb-4 serif-heading">Gallery</h5>
+                    <h5 class="text-white mb-4 judul-footer">Gallery</h5>
                     <div class="row g-2">
                         <div class="col-6">
-                            <div class="footer-gallery-wrap overflow-hidden rounded-2">
-                                <img src="images/footer1.jpg" class="img-fluid footer-gallery-img w-100" alt="Popcorn Bioskop">
+                            <div class="galeri-footer overflow-hidden rounded-2">
+                                <img src="images/footer1.jpg" class="img-fluid foto-galeri w-100" alt="Popcorn">
                             </div>
                         </div>
                         <div class="col-6">
-                            <div class="footer-gallery-wrap overflow-hidden rounded-2">
-                                <img src="images/footer2.jpg" class="img-fluid footer-gallery-img w-100" alt="Roll Film 35mm">
+                            <div class="galeri-footer overflow-hidden rounded-2">
+                                <img src="images/footer2.jpg" class="img-fluid foto-galeri w-100" alt="Roll Film">
                             </div>
                         </div>
                         <div class="col-6">
-                            <div class="footer-gallery-wrap overflow-hidden rounded-2">
-                                <img src="images/footer3.jpg" class="img-fluid footer-gallery-img w-100" alt="Kacamata 3D Cinema">
+                            <div class="galeri-footer overflow-hidden rounded-2">
+                                <img src="images/footer3.jpg" class="img-fluid foto-galeri w-100" alt="Kacamata 3D">
                             </div>
                         </div>
                         <div class="col-6">
-                            <div class="footer-gallery-wrap overflow-hidden rounded-2">
-                                <img src="images/footer4.jpg" class="img-fluid footer-gallery-img w-100" alt="Layar Bioskop">
+                            <div class="galeri-footer overflow-hidden rounded-2">
+                                <img src="images/footer4.jpg" class="img-fluid foto-galeri w-100" alt="Layar Bioskop">
                             </div>
                         </div>
                     </div>
@@ -870,48 +843,58 @@
 
             <hr class="border-secondary mt-5 mb-4" style="opacity: 0.25;">
             <div class="text-center text-white-50 pb-4 small">
-                Movie &copy; 2026 All Right Reserved By <a href="#" class="text-decoration-none text-cyan fw-semibold">Ivan Budiman (825250051)</a>
+                Movie &copy; 2026 All Right Reserved By <a href="#" class="text-decoration-none teks-biru fw-semibold">Ivan Budiman (825250051)</a>
             </div>
         </div>
     </footer>
 
-    <!-- Bootstrap 5 Bundle JS -->
     <script type="text/javascript" src="js/bootstrap.bundle.min.js"></script>
-
-    <!-- Interactive JavaScript (Memenuhi Materi Pertemuan 9, 10, JS Event, Scroll, SweetAlert2) -->
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            // 1. SCROLL NAVBAR EFFECT (Materi Scroll & Pertemuan 10)
-            const navbar = document.getElementById('mainNavbar');
-            const panelCari = document.getElementById('searchPanel');
+            function bukaInfo(judul, isi, teksBtn, pasKlik) {
+                const judulEl = document.getElementById('judulInfo');
+                const isiEl = document.getElementById('isiInfo');
+                const btnEl = document.getElementById('btnOkInfo');
+                if (judulEl) judulEl.textContent = judul;
+                if (isiEl) isiEl.innerHTML = isi;
+                if (btnEl) {
+                    btnEl.textContent = teksBtn || 'OK';
+                    btnEl.onclick = function () {
+                        if (typeof pasKlik === 'function') pasKlik();
+                    };
+                }
+                const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById('infoModal'));
+                modal.show();
+            }
+
+            // efek scroll navbar, panel cari, tombol kiri kanan
+            const navbar = document.getElementById('navbarAtas');
+            const panelCari = document.getElementById('panelCari');
             const tombolAtas = document.getElementById('tombolAtas');
-            const panelKiri = document.querySelector('.floating-left');
-            const panelKanan = document.querySelector('.floating-right');
+            const panelKiri = document.querySelector('.posisi-kiri');
+            const panelKanan = document.querySelector('.posisi-kanan');
 
             window.addEventListener('scroll', function () {
-                const scrollPos = window.scrollY;
+                const jarakScroll = window.scrollY;
 
-                // Navbar Transisi
                 if (navbar) {
-                    if (scrollPos > 60) {
-                        navbar.classList.add('navbar-scrolled');
+                    if (jarakScroll > 60) {
+                        navbar.classList.add('navbar-putih');
                     } else {
-                        navbar.classList.remove('navbar-scrolled');
+                        navbar.classList.remove('navbar-putih');
                     }
                 }
 
-                // Panel Pencarian Muncul
                 if (panelCari) {
-                    if (scrollPos > 40) {
+                    if (jarakScroll > 40) {
                         panelCari.classList.add('muncul');
                     } else {
                         panelCari.classList.remove('muncul');
                     }
                 }
 
-                // Tombol Scroll To Top & Chat Floating Muncul
                 if (panelKiri && panelKanan) {
-                    if (scrollPos > 300) {
+                    if (jarakScroll > 300) {
                         panelKiri.classList.add('muncul');
                         panelKanan.classList.add('muncul');
                     } else {
@@ -921,7 +904,7 @@
                 }
             });
 
-            // 2. SMOOTH SCROLL TO TOP (Materi Scroll - window.scrollTo)
+            // tombol balik ke atas
             if (tombolAtas) {
                 tombolAtas.addEventListener('click', function () {
                     window.scrollTo({
@@ -931,261 +914,210 @@
                 });
             }
 
-            // 3. DROPDOWN HOVER PADA DESKTOP (Materi JS Event mouseenter/mouseleave)
-            const dropdownElements = document.querySelectorAll('.navbar-nav .dropdown');
-            dropdownElements.forEach(function (dropdownEl) {
-                dropdownEl.addEventListener('mouseenter', function () {
+            // hover dropdown desktop
+            const listDropdown = document.querySelectorAll('.navbar .dropdown-toggle');
+            listDropdown.forEach(function (tombol) {
+                const parent = tombol.closest('.nav-item.dropdown');
+                if (!parent) return;
+
+                tombol.addEventListener('click', function (e) {
                     if (window.innerWidth >= 992) {
-                        const menu = this.querySelector('.dropdown-menu');
-                        if (menu) menu.style.display = 'block';
+                        e.preventDefault();
+                        e.stopPropagation();
                     }
                 });
-                dropdownEl.addEventListener('mouseleave', function () {
+
+                parent.addEventListener('mouseenter', function () {
                     if (window.innerWidth >= 992) {
-                        const menu = this.querySelector('.dropdown-menu');
-                        if (menu) menu.style.display = 'none';
+                        listDropdown.forEach(function (lain) {
+                            if (lain !== tombol) {
+                                const ddLain = bootstrap.Dropdown.getInstance(lain);
+                                if (ddLain) ddLain.hide();
+                            }
+                        });
+                        const dd = bootstrap.Dropdown.getOrCreateInstance(tombol);
+                        dd.show();
                     }
                 });
+
+                parent.addEventListener('mouseleave', function () {
+                    if (window.innerWidth >= 992) {
+                        const dd = bootstrap.Dropdown.getInstance(tombol);
+                        if (dd) dd.hide();
+                    }
+                });
+
+                const menu = parent.querySelector('.dropdown-menu');
+                if (menu) {
+                    menu.querySelectorAll('.dropdown-item').forEach(function (item) {
+                        item.addEventListener('click', function () {
+                            const dd = bootstrap.Dropdown.getInstance(tombol);
+                            if (dd) dd.hide();
+                        });
+                    });
+                }
             });
 
-            // 4. CAROUSEL DRAG / SWIPE DENGAN MOUSE (Materi JS Mouse Events)
-            const myCarousel = document.getElementById('carouselExample');
-            if (myCarousel) {
-                const carouselInner = myCarousel.querySelector('.carousel-inner');
-                let startX = 0;
-                let currentX = 0;
-                let isDragging = false;
+            // drag slider pakai mouse
+            const sliderEl = document.getElementById('sliderFilm');
+            if (sliderEl) {
+                const slider = bootstrap.Carousel.getOrCreateInstance(sliderEl);
+                let awalX = 0;
+                let lagiDrag = false;
 
-                myCarousel.addEventListener('mousedown', function (e) {
-                    startX = e.pageX;
-                    currentX = startX;
-                    isDragging = true;
-                    carouselInner.style.transition = 'none';
-                    carouselInner.style.cursor = 'grabbing';
+                sliderEl.addEventListener('dragstart', function (e) {
+                    e.preventDefault();
                 });
 
-                myCarousel.addEventListener('mousemove', function (e) {
-                    if (!isDragging) return;
-                    currentX = e.pageX;
-                    const distance = currentX - startX;
-                    carouselInner.style.transform = `translateX(${distance}px)`;
-                });
-
-                const stopDragging = function () {
-                    if (!isDragging) return;
-                    isDragging = false;
-                    carouselInner.style.cursor = 'grab';
-
-                    const distance = currentX - startX;
-                    carouselInner.style.transition = 'transform 0.4s ease-out';
-                    carouselInner.style.transform = 'translateX(0)';
-
-                    const carouselInstance = bootstrap.Carousel.getOrCreateInstance(myCarousel);
-                    if (distance > 70) {
-                        carouselInstance.prev();
-                    } else if (distance < -70) {
-                        carouselInstance.next();
+                sliderEl.addEventListener('mousedown', function (e) {
+                    if (e.target.closest('a, button, .carousel-indicators, .carousel-control-prev, .carousel-control-next')) {
+                        return;
                     }
-                };
+                    lagiDrag = true;
+                    awalX = e.clientX;
+                    slider.pause();
+                });
 
-                myCarousel.addEventListener('mouseup', stopDragging);
-                myCarousel.addEventListener('mouseleave', stopDragging);
+                window.addEventListener('mouseup', function (e) {
+                    if (!lagiDrag) return;
+                    lagiDrag = false;
+                    const jarak = e.clientX - awalX;
+                    if (jarak < -40) {
+                        slider.next();
+                    } else if (jarak > 40) {
+                        slider.prev();
+                    }
+                    slider.cycle();
+                });
             }
 
-            // 5. SWEETALERT2 INTERAKSI PENCARIAN TIKET (Materi Form & Event Click)
-            const btnCariTiket = document.getElementById('btnCariTiket');
-            if (btnCariTiket) {
-                btnCariTiket.addEventListener('click', function () {
-                    const tanggal = document.getElementById('pickUpDate').value;
-                    const jamSelect = document.getElementById('selectTime');
-                    const genreSelect = document.getElementById('selectGenre');
+            // cari jadwal
+            const btnCari = document.getElementById('btnCari');
+            if (btnCari) {
+                btnCari.addEventListener('click', function () {
+                    const tgl = document.getElementById('tglNonton').value;
+                    const jamEl = document.getElementById('jamTayang');
+                    const studioEl = document.getElementById('jenisStudio');
 
-                    const jamText = jamSelect.options[jamSelect.selectedIndex].text;
-                    const genreText = genreSelect.options[genreSelect.selectedIndex].text;
+                    const jam = jamEl.options[jamEl.selectedIndex].text;
+                    const studio = studioEl.options[studioEl.selectedIndex].text;
 
-                    if (!tanggal) {
-                        Swal.fire({
-                            icon: 'warning',
-                            title: 'Pilih Tanggal',
-                            text: 'Silakan tentukan tanggal menonton terlebih dahulu!',
-                            confirmButtonColor: '#00a0d2'
-                        });
+                    if (!tgl) {
+                        bukaInfo('Pilih Tanggal', '<p class="text-secondary mb-0">Pilih tanggal nontonnya dulu ya!</p>');
                         return;
                     }
 
-                    Swal.fire({
-                        icon: 'success',
-                        title: 'Jadwal Ditemukan!',
-                        html: `
-                            <div class="text-start p-2">
-                                <p class="mb-1"><i class="bi bi-calendar-check text-cyan"></i> <strong>Tanggal:</strong> ${tanggal}</p>
-                                <p class="mb-1"><i class="bi bi-clock text-cyan"></i> <strong>Jam:</strong> ${jamText}</p>
-                                <p class="mb-1"><i class="bi bi-film text-cyan"></i> <strong>Studio:</strong> ${genreText}</p>
-                                <p class="mt-3 text-muted small">Tersedia 4 studio dengan total 128 kursi kosong. Silakan pilih studio film di bawah.</p>
-                            </div>
-                        `,
-                        confirmButtonColor: '#00a0d2',
-                        confirmButtonText: 'Pilih Kursi Sekarang'
-                    }).then((result) => {
-                        if (result.isConfirmed) {
-                            document.getElementById('nowShowing').scrollIntoView({ behavior: 'smooth' });
-                        }
+                    bukaInfo('Jadwal Tersedia', `
+                        <div class="text-start">
+                            <p class="mb-1"><strong>Tanggal:</strong> ${tgl}</p>
+                            <p class="mb-1"><strong>Jam:</strong> ${jam}</p>
+                            <p class="mb-1"><strong>Studio:</strong> ${studio}</p>
+                            <p class="mt-3 text-muted small">Ada 4 studio dengan 128 kursi kosong. Langsung pilih filmnya di bawah.</p>
+                        </div>
+                    `, 'Lihat Film', function () {
+                        document.getElementById('film')?.scrollIntoView({ behavior: 'smooth' });
                     });
                 });
             }
 
-            // 6. BOOKING FILM TIKET INTERACTIVE (Materi SweetAlert2)
-            document.querySelectorAll('.btn-book-ticket').forEach(function (btn) {
+            // pesan tiket film
+            document.querySelectorAll('.tombol-pesan').forEach(function (btn) {
                 btn.addEventListener('click', function () {
-                    const filmName = this.getAttribute('data-film');
-                    Swal.fire({
-                        icon: 'info',
-                        title: 'Reservasi Tiket Bioskop',
-                        html: `
-                            <p>Anda akan memesan tiket untuk film:</p>
-                            <h4 class="text-cyan fw-bold mb-3">${filmName}</h4>
-                            <div class="mb-3 text-start">
-                                <label class="form-label small fw-semibold">Jumlah Tiket:</label>
-                                <input type="number" id="ticketCount" class="form-control" value="2" min="1" max="10">
-                            </div>
-                        `,
-                        showCancelButton: true,
-                        confirmButtonColor: '#00a0d2',
-                        cancelButtonColor: '#6c757d',
-                        confirmButtonText: 'Lanjut ke Pembayaran',
-                        cancelButtonText: 'Batal'
-                    }).then((result) => {
-                        if (result.isConfirmed) {
-                            const count = document.getElementById('ticketCount').value;
-                            Swal.fire({
-                                icon: 'success',
-                                title: 'Pesanan Diterima!',
-                                text: `Berhasil memesan ${count} tiket untuk film ${filmName}. Kode booking telah dikirim ke email Anda!`,
-                                confirmButtonColor: '#00a0d2'
-                            });
-                        }
-                    });
+                    const namaFilm = this.getAttribute('data-film');
+                    bukaInfo('Pesan Tiket', `
+                        <p class="mb-2">Kamu mau pesan tiket untuk film:</p>
+                        <h4 class="teks-biru fw-bold mb-3">${namaFilm}</h4>
+                        <p class="text-muted small mb-0">Pesanan berhasil diproses. Kode booking sudah dikirim ke email kamu.</p>
+                    `, 'Oke');
                 });
             });
 
-            // 7. VIEW MORE ABOUT BUTTON
-            document.getElementById('btnViewMoreAbout')?.addEventListener('click', function () {
-                Swal.fire({
-                    icon: 'info',
-                    title: 'Tentang Bioskop TixID',
-                    html: `
-                        <p class="text-muted">TixID didirikan dengan visi menghadirkan pengalaman sinema terbaik tanpa kompromi. Menggabungkan arsitektur auditorium berstandar THX, teknologi laser IMAX 4K, dan kemewahan lounge bintang lima.</p>
-                        <p class="text-muted small">Kunjungi cabang-cabang kami di Grand Indonesia, Plaza Senayan, Central Park, dan kota-kota besar lainnya.</p>
-                    `,
-                    confirmButtonColor: '#00a0d2'
-                });
+            // tombol info lainnya
+            document.getElementById('btnTentang')?.addEventListener('click', function () {
+                bukaInfo('Tentang TixID', `
+                    <p class="text-secondary">TixID punya studio dengan standar THX, proyektor laser IMAX 4K, dan lounge tunggu yang nyaman.</p>
+                    <p class="text-muted small mb-0">Tersedia di Grand Indonesia, Plaza Senayan, Central Park, dan kota besar lainnya.</p>
+                `);
             });
 
-            // 8. SPECIAL OFFERS BUTTON
-            document.getElementById('btnSpecialOffers')?.addEventListener('click', function () {
-                Swal.fire({
-                    icon: 'success',
-                    title: 'Promo Spesial Pekan Ini!',
-                    html: `
-                        <div class="text-start p-2">
-                            <div class="p-2 mb-2 bg-light rounded border-start border-4 border-info">
-                                <strong class="d-block text-dark">Beli 1 Gratis 1 (TIXHEMAT)</strong>
-                                <small class="text-muted">Setiap hari Rabu untuk semua film studio reguler.</small>
-                            </div>
-                            <div class="p-2 bg-light rounded border-start border-4 border-primary">
-                                <strong class="d-block text-dark">Diskon 35% Gold Class (TIXGOLD35)</strong>
-                                <small class="text-muted">Khusus pemegang kartu debit/kredit pilihan.</small>
-                            </div>
+            document.getElementById('btnPromo')?.addEventListener('click', function () {
+                bukaInfo('Promo Minggu Ini', `
+                    <div class="text-start">
+                        <div class="p-2 mb-2 bg-light rounded border-start border-4 border-info">
+                            <strong class="d-block text-dark">Beli 1 Gratis 1 (TIXHEMAT)</strong>
+                            <small class="text-muted">Berlaku tiap hari Rabu untuk studio reguler.</small>
                         </div>
-                    `,
-                    confirmButtonColor: '#00a0d2',
-                    confirmButtonText: 'Klaim Voucher'
-                });
+                        <div class="p-2 bg-light rounded border-start border-4 border-primary">
+                            <strong class="d-block text-dark">Diskon 35% Gold Class (TIXGOLD35)</strong>
+                            <small class="text-muted">Khusus kartu debit/kredit tertentu.</small>
+                        </div>
+                    </div>
+                `, 'Ambil Voucher');
             });
 
-            // 9. VIEW ALL MOVIES
-            document.getElementById('btnViewAllYachts')?.addEventListener('click', function () {
-                Swal.fire({
-                    icon: 'info',
-                    title: 'Katalog Lengkap Film',
-                    text: 'Menampilkan lebih dari 40 film lokal & internasional yang sedang tayang dan segera hadir.',
-                    confirmButtonColor: '#00a0d2'
-                });
+            document.getElementById('btnSemuaFilm')?.addEventListener('click', function () {
+                bukaInfo('Semua Film', '<p class="text-secondary mb-0">Ada lebih dari 40 film lokal dan luar negeri yang sedang tayang di seluruh cabang kami.</p>');
             });
 
-            // 10. LEARN MORE OFFER
-            document.getElementById('btnLearnMoreOffer')?.addEventListener('click', function () {
-                Swal.fire({
-                    icon: 'info',
-                    title: 'Fasilitas & Layanan Eksklusif',
-                    text: 'Tersedia layanan reservasi auditorium penuh untuk nonton bareng keluarga, gathering perusahaan, atau pemutaran film independen.',
-                    confirmButtonColor: '#00a0d2'
-                });
+            document.getElementById('btnLayanan')?.addEventListener('click', function () {
+                bukaInfo('Info Layanan', '<p class="text-secondary mb-0">Bisa booking satu studio penuh buat acara nobar keluarga, kantor, atau komunitas.</p>');
             });
 
-            // 11. PLAY TRAILER MODAL
-            document.getElementById('btnPlayTrailer')?.addEventListener('click', function () {
-                const videoModal = new bootstrap.Modal(document.getElementById('videoModal'));
+            // modal trailer
+            const videoModalEl = document.getElementById('videoModal');
+            const frameTrailer = document.getElementById('frameTrailer');
+            const linkTrailer = frameTrailer ? frameTrailer.src : '';
+
+            document.getElementById('btnPlay')?.addEventListener('click', function () {
+                const videoModal = bootstrap.Modal.getOrCreateInstance(videoModalEl);
                 videoModal.show();
             });
 
-            // 12. CONTACT MANAGER BUTTON
-            document.getElementById('btnContactManager')?.addEventListener('click', function () {
-                const chatModal = new bootstrap.Modal(document.getElementById('chatModal'));
-                document.getElementById('kategoriPesan').value = '1';
+            if (videoModalEl && frameTrailer) {
+                videoModalEl.addEventListener('hidden.bs.modal', function () {
+                    frameTrailer.src = '';
+                    frameTrailer.src = linkTrailer;
+                });
+            }
+
+            // modal chat dan kirim pesan
+            document.getElementById('btnKontak')?.addEventListener('click', function () {
+                const chatModal = bootstrap.Modal.getOrCreateInstance(document.getElementById('chatModal'));
+                const topik = document.getElementById('kategoriPesan');
+                if (topik) topik.value = '1';
                 chatModal.show();
             });
 
-            // 13. KIRIM PESAN CHAT MODAL
-            document.getElementById('btnKirimPesan')?.addEventListener('click', function () {
+            document.getElementById('btnKirim')?.addEventListener('click', function () {
                 const nama = document.getElementById('namaPengirim').value.trim();
                 const email = document.getElementById('emailPengirim').value.trim();
                 const pesan = document.getElementById('isiPesan').value.trim();
 
                 if (!nama || !email || !pesan) {
-                    Swal.fire({
-                        icon: 'warning',
-                        title: 'Harap Lengkapi Form',
-                        text: 'Mohon isi nama, email, dan pesan Anda sebelum mengirim.',
-                        confirmButtonColor: '#00a0d2'
-                    });
+                    bukaInfo('Data Belum Lengkap', '<p class="text-secondary mb-0">Isi nama, email, sama pesannya dulu ya.</p>');
                     return;
                 }
 
-                // Tutup modal form
-                const modalEl = document.getElementById('chatModal');
-                const modalInstance = bootstrap.Modal.getInstance(modalEl);
-                if (modalInstance) modalInstance.hide();
+                const chatModalEl = document.getElementById('chatModal');
+                const chatInst = bootstrap.Modal.getInstance(chatModalEl);
+                if (chatInst) chatInst.hide();
 
-                // Notifikasi sukses
-                Swal.fire({
-                    icon: 'success',
-                    title: 'Pesan Terkirim!',
-                    html: `
-                        <p>Terima kasih <strong>${nama}</strong>!</p>
-                        <p class="small text-muted">Pesan Anda telah kami teruskan ke tim Customer Service TixID. Kami akan segera menghubungi Anda melalui email <strong>${email}</strong>.</p>
-                    `,
-                    confirmButtonColor: '#00a0d2'
-                });
+                bukaInfo('Pesan Terkirim', `
+                    <p>Makasih <strong>${nama}</strong>!</p>
+                    <p class="small text-muted mb-0">Pesanmu sudah masuk. Nanti tim kami balas lewat email <strong>${email}</strong>.</p>
+                `);
 
                 document.getElementById('formChat').reset();
             });
 
-            // 14. KLIK PADA KARTU DESTINASI
-            document.querySelectorAll('.destination-card').forEach(function (card) {
-                card.addEventListener('click', function () {
-                    const destName = this.querySelector('.dest-title').textContent;
-                    Swal.fire({
-                        icon: 'info',
-                        title: destName,
-                        html: `
-                            <p class="text-muted"><i class="bi bi-geo-alt text-danger"></i> Pusat Perbelanjaan & Hiburan</p>
-                            <p class="small text-secondary">Fasilitas: 8 Studio, IMAX Laser, Gold Class Lounge, Snack Bar, dan Parkir Luas.</p>
-                            <p class="small text-secondary">Jam Operasional: 10:00 - 23:30 WIB</p>
-                        `,
-                        confirmButtonColor: '#00a0d2',
-                        confirmButtonText: 'Lihat Jadwal Bioskop Ini'
-                    });
+            // klik kartu lokasi
+            document.querySelectorAll('.box-lokasi').forEach(function (box) {
+                box.addEventListener('click', function () {
+                    const nama = this.querySelector('.nama-lokasi')?.textContent || 'Bioskop TixID';
+                    bukaInfo(nama, `
+                        <p class="text-secondary mb-1"><strong>Fasilitas:</strong> 8 Studio, IMAX Laser, Gold Class Lounge, Snack Bar, Parkir Luas.</p>
+                        <p class="small text-muted mb-0"><strong>Jam Buka:</strong> 10:00 - 23:30 WIB</p>
+                    `, 'Cek Jadwal');
                 });
             });
         });
