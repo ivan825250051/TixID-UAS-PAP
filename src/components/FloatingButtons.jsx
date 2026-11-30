@@ -5,7 +5,7 @@ function FloatingButtons() {
 
   useEffect(() => {
     const aturScroll = () => {
-      setMuncul(window.scrollY > 300)
+      setMuncul(window.scrollY > 100)
     }
     window.addEventListener('scroll', aturScroll, { passive: true })
     return () => window.removeEventListener('scroll', aturScroll)
