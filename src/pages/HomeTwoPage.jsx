@@ -21,7 +21,7 @@ const galeriSuasana = [
   { src: '/images/G35.jpg', alt: 'Suasana Bioskop 5', lebar: false },
 ]
 
-// State pemutaran GIF diisolasi di komponen anak agar re-render tidak mengubah kelas active Bootstrap Carousel
+// state pemutaran GIF diisolasi di komponen anak agar re-render tidak mengubah kelas active Bootstrap Carousel
 function SlideBerandaItem({ slide, getSlider }) {
   const [sedangPutar, setSedangPutar] = useState(false)
   const [gifStamp, setGifStamp] = useState(0)
@@ -40,12 +40,27 @@ function SlideBerandaItem({ slide, getSlider }) {
 
   return (
     <>
-      <img
-        src={sedangPutar ? `/images/G36.gif?t=${gifStamp}` : slide.gambar}
-        className="d-block w-100"
-        alt={slide.alt}
-        style={sedangPutar ? { filter: 'brightness(0.88)' } : undefined}
-      />
+      {sedangPutar ? (
+        <video
+          src="/images/dolby.webm"
+          className="d-block w-100"
+          autoPlay
+          loop
+          playsInline
+          style={{
+            height: '100vh',
+            minHeight: '600px',
+            objectFit: 'cover',
+            filter: 'brightness(0.88)',
+          }}
+        />
+      ) : (
+        <img
+          src={slide.gambar}
+          className="d-block w-100"
+          alt={slide.alt}
+        />
+      )}
       <div className="carousel-caption tulisan-slider-kiri d-none d-md-block text-start">
         <div className="container">
           <h1 className="judul-slider">
@@ -169,7 +184,6 @@ function HomeTwoPage({ onNavigate }) {
     <>
       <SliderBerandaDua />
 
-      {/* tentang kami dan pesan tiket */}
       <section className="py-5 bg-white" id="tentangKami">
         <div className="container py-3">
           <div className="row g-5 align-items-start">

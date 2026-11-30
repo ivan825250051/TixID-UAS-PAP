@@ -19,20 +19,6 @@ const SliderHeroHomeSatu = memo(function SliderHeroHomeSatu() {
 
   return (
     <div id="sliderFilm" className="carousel slide" ref={sliderRef}>
-      <div className="carousel-indicators">
-        {slideHomeSatu.map((slide, idx) => (
-          <button
-            key={slide.judul}
-            type="button"
-            data-bs-target="#sliderFilm"
-            data-bs-slide-to={idx}
-            className={idx === 0 ? 'active' : undefined}
-            aria-current={idx === 0 ? 'true' : undefined}
-            aria-label={`Slide ${idx + 1}`}
-          ></button>
-        ))}
-      </div>
-
       <div className="carousel-inner">
         {slideHomeSatu.map((slide, idx) => (
           <div key={slide.judul} className={`carousel-item${idx === 0 ? ' active' : ''}`}>
@@ -358,12 +344,23 @@ function HomePage({ onNavigate }) {
             if (sedangPutarGif) setSedangPutarGif(false)
           }}
         >
-          <img
-            src={sedangPutarGif ? `/images/G36.gif?t=${gifStamp}` : '/images/G17.jpg'}
-            alt="Trailer Resmi"
-            className="bg-video"
-            id="gambarTrailer"
-          />
+          {sedangPutarGif ? (
+            <video
+              src="/images/dolby.webm"
+              className="bg-video"
+              id="gambarTrailer"
+              autoPlay
+              loop
+              playsInline
+            />
+          ) : (
+            <img
+              src="/images/G17.jpg"
+              alt="Trailer Resmi"
+              className="bg-video"
+              id="gambarTrailer"
+            />
+          )}
           <div className="tengah-video">
             <button
               type="button"

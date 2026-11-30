@@ -87,7 +87,7 @@ function Footer({ onNavigate }) {
               <i className="ic ic-lokasi fs-5 me-3 ikon-biru"></i>
               <div>
                 <strong className="text-white d-block mb-1">Location:</strong>
-                <span className="text-white-50 small">Grand Indonesia West Mall Lt. 8, Jakarta Pusat</span>
+                <span className="text-white-50 small">Universitas Tarumanagara Gedung R</span>
               </div>
             </div>
 
@@ -103,7 +103,7 @@ function Footer({ onNavigate }) {
               <i className="ic ic-telp fs-5 me-3 ikon-biru"></i>
               <div>
                 <strong className="text-white d-block mb-1">Phone:</strong>
-                <span className="text-white-50 small">+62 21 5050 1234</span>
+                <span className="text-white-50 small">+62 814-1348-7126</span>
               </div>
             </div>
           </div>
