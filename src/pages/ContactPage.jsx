@@ -47,6 +47,11 @@ function ContactPage({ onNavigate }) {
 
       <section className="bagian-kontak-utama bg-white" id="formDanPeta">
         <div className="container">
+          <div className="text-center mb-5">
+            <p className="teks-sambung">Contact</p>
+            <h2 className="judul-utama mb-0">Send Your Message</h2>
+          </div>
+
           <div className="row g-4 align-items-center">
             <div className="col-lg-6">
               <div className="pe-lg-3">
