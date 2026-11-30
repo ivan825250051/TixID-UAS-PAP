@@ -112,9 +112,9 @@ function ContactPage({ onNavigate }) {
             <div className="col-lg-6">
               <div className="kotak-peta-google">
                 <iframe
-                  src="https://maps.google.com/maps?q=Grand%20Indonesia%2C%20Jakarta%20Pusat%2C%20Indonesia&t=m&z=15&output=embed&iwloc=near"
-                  title="Grand Indonesia, Jakarta Pusat, Indonesia"
-                  aria-label="Grand Indonesia, Jakarta Pusat, Indonesia"
+                  src="https://maps.google.com/maps?q=Universitas%20Tarumanagara%2C%20Jakarta%20Barat%2C%20Indonesia&t=m&z=15&output=embed&iwloc=near"
+                  title="Universitas Tarumanagara, Jakarta Barat, Indonesia"
+                  aria-label="Universitas Tarumanagara, Jakarta Barat, Indonesia"
                   allowFullScreen
                 ></iframe>
               </div>
